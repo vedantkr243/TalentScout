@@ -1,0 +1,25 @@
+[TalentScout 2026-12-15T01:42:35+05:30] LangGraph execution started.
+[TalentScout 2026-12-15T01:42:35+05:30] LangGraph start invocation thread_id=67d0df76-a6ac-40b2-8755-ddb5acf61380.
+[TalentScout 2026-12-15T01:42:35+05:30] LangGraph paused for clarification.
+[TalentScout 2026-12-15T01:43:09+05:30] LangGraph execution started.
+[TalentScout 2026-12-15T01:43:09+05:30] LangGraph resume invocation thread_id=67d0df76-a6ac-40b2-8755-ddb5acf61380.
+[TalentScout 2026-12-15T01:43:09+05:30] Adzuna search started for 'Software  Engineer' in 'Bangalore'.
+[TalentScout 2026-12-15T01:43:13+05:30] Adzuna search completed with 50 postings.
+[TalentScout 2026-12-15T01:43:13+05:30] Skill extraction started for 49 postings.
+[TalentScout 2026-12-15T01:43:13+05:30] Gemini invocation started: skill extraction batch 1/5 (attempt 1/3).
+[TalentScout 2026-12-15T01:43:15+05:30] Gemini invocation completed: skill extraction batch 1/5.
+[TalentScout 2026-12-15T01:43:15+05:30] Gemini invocation started: skill extraction batch 2/5 (attempt 1/3).
+[TalentScout 2026-12-15T01:43:19+05:30] Gemini invocation completed: skill extraction batch 2/5.
+[TalentScout 2026-12-15T01:43:19+05:30] Gemini invocation started: skill extraction batch 3/5 (attempt 1/3).
+[TalentScout 2026-12-15T01:43:24+05:30] Gemini invocation completed: skill extraction batch 3/5.
+[TalentScout 2026-12-15T01:43:24+05:30] Gemini invocation started: skill extraction batch 4/5 (attempt 1/3).
+[TalentScout 2026-12-15T01:43:25+05:30] Gemini invocation completed: skill extraction batch 4/5.
+[TalentScout 2026-12-15T01:43:26+05:30] Gemini invocation started: skill extraction batch 5/5 (attempt 1/3).
+[TalentScout 2026-12-15T01:43:27+05:30] Gemini invocation completed: skill extraction batch 5/5.
+[TalentScout 2026-12-15T01:43:27+05:30] Skill extraction completed for 32 postings with extracted skills.
+[TalentScout 2026-12-15T01:43:27+05:30] Market report generation started.
+[TalentScout 2026-12-15T01:43:27+05:30] Gemini invocation started: structured market narrative (attempt 1/3).
+[TalentScout 2026-12-15T01:43:28+05:30] Gemini invocation failed: operation=structured market narrative; status=503; message=503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[TalentScout 2026-12-15T01:43:28+05:30] Gemini structured market narrative exception details: [{"exception_class": "langchain_google_genai.chat_models.GoogleAPIError", "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}", "http_status": "503", "api_status": "UNAVAILABLE", "api_message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "response_details": {"error": {"code": "503", "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE"}}, "response": {"status_code": "503", "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent", "text": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n", "json": {"error": {"code": "503", "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE"}}}}, {"exception_class": "google.genai.errors.ServerError", "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}", "http_status": "503", "api_status": "UNAVAILABLE", "api_message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "response_details": {"error": {"code": "503", "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE"}}, "response": {"status_code": "503", "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent", "text": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n", "json": {"error": {"code": "503", "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE"}}}}]
+[TalentScout 2026-12-15T01:43:28+05:30] Market report generation completed.
+[TalentScout 2026-12-15T01:43:28+05:30] LangGraph execution completed.

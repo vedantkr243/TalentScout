@@ -1,0 +1,61 @@
+{
+  "summary": "The search retrieved 50 relevant postings for Data Analyst in Bangalore.",
+  "insights": [
+    {
+      "dimension": "Demand and volume",
+      "finding": "50 relevant postings were retrieved, including 10 recent postings.",
+      "confidence": "High",
+      "postings_count": 50
+    },
+    {
+      "dimension": "Compensation",
+      "finding": "Salary disclosure was 52.0%.",
+      "confidence": "Medium",
+      "postings_count": 26
+    },
+    {
+      "dimension": "Skills",
+      "finding": "Skills could not be extracted from the available job descriptions.",
+      "confidence": "Low",
+      "postings_count": 0
+    }
+  ],
+  "total_relevant_postings": 50,
+  "recent_postings": 10,
+  "top_hiring_employers": [
+    "Multi Recruit",
+    "Wissen Technology",
+    "GE Vernova",
+    "Amagi Media Labs",
+    "Cisco"
+  ],
+  "compensation": {
+    "currency": "INR",
+    "period": "annual",
+    "minimum": 100000.0,
+    "maximum": 3500000.0,
+    "median": 925000.0,
+    "percentile_25": 675000.0,
+    "percentile_75": 1387500.0,
+    "salary_disclosed_postings": 26,
+    "salary_disclosure_percentage": 52.0
+  },
+  "recommendation": {
+    "suggested_job_title": "Data Analyst",
+    "recommended_salary_band": "INR 675,000-1,387,500 per year",
+    "recommended_skills": [],
+    "hiring_outlook": "Competitive",
+    "hiring_outlook_explanation": "The retrieved posting volume provides a market benchmark; validate against candidate availability."
+  },
+  "run_notes": [
+    "No postings were returned for the search query 'Entry level Data Analyst' in Bangalore.",
+    "Gemini skill extraction failed for a batch (GoogleRateLimitError, HTTP 429: Error calling model 'gemini-3.8-flash' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head t). That batch was omitted; no skills were inferred.",
+    "Gemini report generation failed (GoogleRateLimitError, HTTP 429: Error calling model 'gemini-3.8-flash' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head t); deterministic report text was used."
+  ],
+  "assumptions_and_limitations": [
+    "Recent postings means postings dated within the 30 days before this report; missing or unparsable dates are not counted as recent.",
+    "Adzuna salary values are treated as annual amounts in the market currency. Values are not converted between currencies.",
+    "Salary percentiles use each posting with a valid disclosed range's midpoint (or its sole reported endpoint); inconsistent ranges are excluded.",
+    "Skill counts reflect skills Gemini could explicitly extract from available descriptions; descriptions can be incomplete."
+  ]
+}

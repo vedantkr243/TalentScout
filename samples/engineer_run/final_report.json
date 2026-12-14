@@ -1,0 +1,68 @@
+{
+  "summary": "The search retrieved 49 relevant postings for Software Engineer in Bangalore.",
+  "insights": [
+    {
+      "dimension": "Demand and volume",
+      "finding": "49 relevant postings were retrieved, including 20 recent postings.",
+      "confidence": "High",
+      "postings_count": 49
+    },
+    {
+      "dimension": "Compensation",
+      "finding": "Salary disclosure was 38.8%.",
+      "confidence": "Medium",
+      "postings_count": 19
+    },
+    {
+      "dimension": "Skills",
+      "finding": "Most mentioned skills: designing, coding, agile methodologies, Software Engineering, Java.",
+      "confidence": "High",
+      "postings_count": 32
+    }
+  ],
+  "total_relevant_postings": 49,
+  "recent_postings": 20,
+  "top_hiring_employers": [
+    "Trigent Software Private Limited",
+    "Cisco",
+    "WeRize",
+    "Texas Instruments",
+    "Intech Additive Solutions Pvt Ltd"
+  ],
+  "compensation": {
+    "currency": "INR",
+    "period": "annual",
+    "minimum": 350000.0,
+    "maximum": 5500000.0,
+    "median": 1250000.0,
+    "percentile_25": 950000.0,
+    "percentile_75": 2050000.0,
+    "salary_disclosed_postings": 19,
+    "salary_disclosure_percentage": 38.8
+  },
+  "recommendation": {
+    "suggested_job_title": "Software Engineer",
+    "recommended_salary_band": "INR 950,000-2,050,000 per year",
+    "recommended_skills": [
+      "designing",
+      "coding",
+      "agile methodologies",
+      "Software Engineering",
+      "Java",
+      "contemporary frameworks",
+      "C#",
+      "Web API"
+    ],
+    "hiring_outlook": "Competitive",
+    "hiring_outlook_explanation": "The retrieved posting volume provides a market benchmark; validate against candidate availability."
+  },
+  "run_notes": [
+    "Gemini report generation failed (GoogleAPIError, HTTP 503: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}); deterministic report text was used."
+  ],
+  "assumptions_and_limitations": [
+    "Recent postings means postings dated within the 30 days before this report; missing or unparsable dates are not counted as recent.",
+    "Adzuna salary values are treated as annual amounts in the market currency. Values are not converted between currencies.",
+    "Salary percentiles use each posting with a valid disclosed range's midpoint (or its sole reported endpoint); inconsistent ranges are excluded.",
+    "Skill counts reflect skills Gemini could explicitly extract from available descriptions; descriptions can be incomplete."
+  ]
+}

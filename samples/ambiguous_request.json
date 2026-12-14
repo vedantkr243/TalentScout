@@ -1,0 +1,60 @@
+{
+  "summary": "The search retrieved 49 relevant postings for Software Engineer in Bangalore.",
+  "insights": [
+    {
+      "dimension": "Demand and volume",
+      "finding": "49 relevant postings were retrieved, including 21 recent postings.",
+      "confidence": "High",
+      "postings_count": 49
+    },
+    {
+      "dimension": "Compensation",
+      "finding": "Salary disclosure was 36.7%.",
+      "confidence": "Medium",
+      "postings_count": 18
+    },
+    {
+      "dimension": "Skills",
+      "finding": "Skills could not be extracted from the available job descriptions.",
+      "confidence": "Low",
+      "postings_count": 0
+    }
+  ],
+  "total_relevant_postings": 49,
+  "recent_postings": 21,
+  "top_hiring_employers": [
+    "Trigent Software Private Limited",
+    "Cisco",
+    "Smiths Detection",
+    "Texas Instruments",
+    "Intech Additive Solutions Pvt Ltd"
+  ],
+  "compensation": {
+    "currency": "INR",
+    "period": "annual",
+    "minimum": 350000.0,
+    "maximum": 5500000.0,
+    "median": 1275000.0,
+    "percentile_25": 925000.0,
+    "percentile_75": 2075000.0,
+    "salary_disclosed_postings": 18,
+    "salary_disclosure_percentage": 36.7
+  },
+  "recommendation": {
+    "suggested_job_title": "Software Engineer",
+    "recommended_salary_band": "INR 925,000-2,075,000 per year",
+    "recommended_skills": [],
+    "hiring_outlook": "Competitive",
+    "hiring_outlook_explanation": "The retrieved posting volume provides a market benchmark; validate against candidate availability."
+  },
+  "run_notes": [
+    "Gemini skill extraction failed for a batch (GoogleRateLimitError, HTTP 429: Error calling model 'gemini-3.8-flash' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head t). That batch was omitted; no skills were inferred.",
+    "Gemini report generation failed (GoogleRateLimitError, HTTP 429: Error calling model 'gemini-3.8-flash' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head t); deterministic report text was used."
+  ],
+  "assumptions_and_limitations": [
+    "Recent postings means postings dated within the 30 days before this report; missing or unparsable dates are not counted as recent.",
+    "Adzuna salary values are treated as annual amounts in the market currency. Values are not converted between currencies.",
+    "Salary percentiles use each posting with a valid disclosed range's midpoint (or its sole reported endpoint); inconsistent ranges are excluded.",
+    "Skill counts reflect skills Gemini could explicitly extract from available descriptions; descriptions can be incomplete."
+  ]
+}

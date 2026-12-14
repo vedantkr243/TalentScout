@@ -1,0 +1,66 @@
+{
+  "summary": "The Data Analyst job market in Bangalore shows steady activity with 45 total relevant postings and 16 recent postings, led by employers such as ThermoFisher Scientific and EXL.",
+  "insights": [
+    {
+      "dimension": "Demand and volume",
+      "finding": "A total of 45 relevant postings were recorded, including 16 recent postings, with top hiring employers comprising ThermoFisher Scientific, EXL, Euromonitor, RELX INC, and Aqilea.",
+      "confidence": "High",
+      "postings_count": 45
+    },
+    {
+      "dimension": "Compensation",
+      "finding": "Compensation for disclosed roles ranges from an annual minimum of 700000.0 INR to a maximum of 3500000.0 INR, with a median of 1587500.0 INR and a salary disclosure percentage of 22.2 percent across 10 postings.",
+      "confidence": "Medium",
+      "postings_count": 10
+    },
+    {
+      "dimension": "Skills",
+      "finding": "The most frequently demanded skills include SQL, Power BI, Data Analytics, Tableau, and Cloud Data Engineer, identified from a subset of 13 jobs with extracted skills.",
+      "confidence": "Medium",
+      "postings_count": 13
+    }
+  ],
+  "total_relevant_postings": 45,
+  "recent_postings": 16,
+  "top_hiring_employers": [
+    "ThermoFisher Scientific",
+    "EXL",
+    "Euromonitor",
+    "RELX INC",
+    "Aqilea"
+  ],
+  "compensation": {
+    "currency": "INR",
+    "period": "annual",
+    "minimum": 700000.0,
+    "maximum": 3500000.0,
+    "median": 1587500.0,
+    "percentile_25": 1412500.0,
+    "percentile_75": 2637500.0,
+    "salary_disclosed_postings": 10,
+    "salary_disclosure_percentage": 22.2
+  },
+  "recommendation": {
+    "suggested_job_title": "Data Analyst",
+    "recommended_salary_band": "INR 1,412,500-2,637,500 per year",
+    "recommended_skills": [
+      "SQL",
+      "Power BI",
+      "Data Analytics",
+      "Tableau",
+      "Cloud Data Engineer",
+      "AI data solutions",
+      "cloud platforms",
+      "AI and Data infrastructure"
+    ],
+    "hiring_outlook": "Competitive",
+    "hiring_outlook_explanation": "The market features a moderate volume of postings and multiple active employers like ThermoFisher Scientific and EXL, reflecting a balanced yet active recruitment environment for Data Analysts in Bangalore."
+  },
+  "run_notes": [],
+  "assumptions_and_limitations": [
+    "Recent postings means postings dated within the 30 days before this report; missing or unparsable dates are not counted as recent.",
+    "Adzuna salary values are treated as annual amounts in the market currency. Values are not converted between currencies.",
+    "Salary percentiles use each posting with a valid disclosed range's midpoint (or its sole reported endpoint); inconsistent ranges are excluded.",
+    "Skill counts reflect skills Gemini could explicitly extract from available descriptions; descriptions can be incomplete."
+  ]
+}
